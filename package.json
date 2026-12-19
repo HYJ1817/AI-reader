@@ -34,7 +34,7 @@
     "xmldom": "npm:@xmldom/xmldom@^0.8.15"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.2",
+    "@opennextjs/cloudflare": "^1.21.2",
     "@playwright/test": "^1.61.1",
     "@types/node": "^20",
     "@types/react": "^19",
